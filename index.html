@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMORPG Game Client</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    
+    <!-- UI Overlay -->
+    <div class="ui-overlay">
+        <!-- Debug Panel -->
+        <div class="ui-panel debug-panel" id="debugPanel">
+            <h3 style="margin: 0 0 8px 0; color: #4a9eff; font-size: 12px;">Game Status</h3>
+            <div id="debugInfo"></div>
+        </div>
+        
+        <!-- Minimap -->
+        <div class="ui-panel minimap" id="minimap">
+            <h3 style="margin: 0 0 8px 0; color: #4a9eff; text-align: center; font-size: 12px;">Minimap</h3>
+            <canvas id="minimapCanvas" width="130" height="130" style="border-radius: 50%;"></canvas>
+        </div>
+        
+        <!-- Player List -->
+        <div class="ui-panel player-list" id="playerList">
+            <h3 style="margin: 0 0 8px 0; color: #4a9eff; font-size: 12px;">Players Online</h3>
+            <div id="playersList"></div>
+        </div>
+        
+        <!-- Chat Panel -->
+        <div class="ui-panel chat-panel" id="chatPanel">
+            <h3 style="margin: 0 0 8px 0; color: #4a9eff; font-size: 12px;">Chat</h3>
+            <div class="chat-messages" id="chatMessages">
+                <div style="color: #888;">Welcome to the game! Use arrow keys to move.</div>
+            </div>
+            <input type="text" class="chat-input" id="chatInput" placeholder="Type a message...">
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
